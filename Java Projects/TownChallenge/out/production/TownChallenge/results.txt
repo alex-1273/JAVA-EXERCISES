@@ -1,0 +1,36 @@
+* * * Set: 1 * * *
+Belfast        6 Delfast        0
+Felfast        5 Gelfast        3
+Helfast        0 Jelfast        9
+Kelfast        9 Melfast        3
+Homes 3, Draws 0, Aways 1
+
+* * * Set: 2 * * *
+Belfast        5 Delfast        1
+Felfast        9 Gelfast        7
+Helfast        8 Jelfast        5
+Kelfast        4 Melfast        5
+Homes 3, Draws 0, Aways 1
+
+* * * Set: 3 * * *
+Belfast        3 Delfast        6
+Felfast        2 Gelfast        1
+Helfast        9 Jelfast        0
+Kelfast        3 Melfast        5
+Homes 2, Draws 0, Aways 2
+
+* * * Set: 4 * * *
+Belfast        8 Delfast        7
+Felfast        3 Gelfast        0
+Helfast        1 Jelfast        1
+Kelfast        7 Melfast        1
+Homes 3, Draws 1, Aways 0
+
+* * * Set: 5 * * *
+Belfast        4 Delfast        7
+Felfast        4 Gelfast        1
+Helfast        1 Jelfast        8
+Kelfast        9 Melfast        3
+Homes 2, Draws 0, Aways 2
+
+Write complete
